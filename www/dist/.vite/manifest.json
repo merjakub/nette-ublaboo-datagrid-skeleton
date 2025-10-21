@@ -1,0 +1,34 @@
+{
+  "assets/js/main.js": {
+    "file": "app.js",
+    "name": "app",
+    "src": "assets/js/main.js",
+    "isEntry": true,
+    "css": [
+      "app.css"
+    ],
+    "assets": [
+      "fa-brands-400.woff2",
+      "fa-regular-400.woff2",
+      "fa-solid-900.woff2"
+    ]
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2": {
+    "file": "fa-brands-400.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-regular-400.woff2": {
+    "file": "fa-regular-400.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-regular-400.woff2"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2": {
+    "file": "fa-solid-900.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2"
+  },
+  "node_modules/ublaboo-datagrid/assets/datagrid.js": {
+    "file": "datagrid.js",
+    "name": "datagrid",
+    "src": "node_modules/ublaboo-datagrid/assets/datagrid.js",
+    "isEntry": true
+  }
+}
