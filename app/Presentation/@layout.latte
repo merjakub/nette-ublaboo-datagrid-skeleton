@@ -6,12 +6,17 @@
 
 	<title>{ifset title}{include title|stripHtml} | {/ifset}Nette Web</title>
 
-	{asset? 'main.js'}
+	<link rel="stylesheet" href="/dist/app.css">
 </head>
 
 <body>
 	<div n:foreach="$flashes as $flash" n:class="flash, $flash->type">{$flash->message}</div>
 
 	{include content}
+
+	{block scripts}
+		<script type="module" src="/dist/app.js"></script>
+		<script type="module" src="/dist/datagrid.js"></script>
+	{/block}
 </body>
 </html>
